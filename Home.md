@@ -2,9 +2,7 @@ Short Version:
 1. Install Raspbian lite
 2. Login an type:
 
-`sudo apt update`
-
-`sudo apt install -y git`
+`sudo apt update && sudo apt install -y git`
 
 `git clone https://github.com/steigerbalett/pi_video_looper.git`
 
